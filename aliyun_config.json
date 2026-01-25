@@ -1,0 +1,7 @@
+{
+    "api_key": "sk-sp-f727cd1676814611aef6274da0998034",
+    "model": "qwen3-coder-plus",
+    "api_type": "openai",
+    "base_url": "https://coding.dashscope.aliyuncs.com/v1",
+    "_comment": "可选的 api_type: 'openai' 或 'anthropic'。对应 base_url: https://coding.dashscope.aliyuncs.com/v1 或 https://coding.dashscope.aliyuncs.com/apps/anthropic"
+}
